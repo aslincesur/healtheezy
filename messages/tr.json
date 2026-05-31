@@ -1,0 +1,147 @@
+{
+  "nav": {
+    "services": "Hizmetler",
+    "howItWorks": "Nasıl Çalışır?",
+    "clinics": "Klinikler",
+    "contact": "İletişim",
+    "flights": "Uçak Biletleri",
+    "myProcess": "Sürecim",
+    "login": "Giriş Yap",
+    "register": "Üye Ol"
+  },
+  "hero": {
+    "badge": "Türkiye'nin İlk Uçtan Uca Sağlık Deneyim Platformu",
+    "title1": "Sağlık Yolculuğun,",
+    "title2": "Pürüzsüz",
+    "title3": "Bir",
+    "title4": "Yaşam Deneyimine",
+    "title5": "Dönüşüyor",
+    "subtitle": "Uçağından kliniğine, post-op bakımından restoranına kadar her detay önceden planlandı. Sen sadece yenilenmeye odaklan.",
+    "planBtn": "Sürecimi Planla →",
+    "processBtn": "Sürecime Git →",
+    "howBtn": "Nasıl Çalışır?",
+    "stat1": "Yıllık Sağlık Turisti",
+    "stat2": "Uçtan Uca Deneyim",
+    "stat3": "Şifreli Belge Güvenliği",
+    "stat4": "Destek & Koordinasyon"
+  },
+  "features": {
+    "badge": "360° Deneyim Modülleri",
+    "title": "Her İhtimal Önceden Planlandı",
+    "f1title": "Medikal Öncelikli Akıllı Harita",
+    "f1desc": "Post-op gastronomi filtreleri, nöbetçi eczaneler ve VIP transfer noktaları tek haritada.",
+    "f2title": "İnteraktif Süreç Zaman Çizelgesi",
+    "f2desc": "Havalimanı karşılamasından dikiş alınma gününe kadar tüm süreç şeffaf bir timeline'da.",
+    "f3title": "Dijital Sağlık Kasası",
+    "f3desc": "Epikriz, tahlil ve reçeteleriniz KVKK/GDPR uyumlu şifreli kasada güvende.",
+    "f4title": "Manipülasyon Korumalı Puanlama",
+    "f4desc": "Sadece gerçek hastalar değerlendirme yapar. Kriptografik hash ile sahte yorum imkânsız.",
+    "f5title": "Post-Op Medikal Bakım Katmanı",
+    "f5desc": "Saç ekimi sonrası hassas yıkama ve medikal cilt koruma sertifikalı partner salonlar.",
+    "f6title": "Refakatçi Konfor Noktaları",
+    "f6desc": "Uzun ameliyat bekleyişlerinde yakınlarınız için klinik çevresindeki premium rahatlatma alanları."
+  },
+  "timeline": {
+    "badge": "İnteraktif Süreç Zaman Çizelgesi",
+    "title": "Sürecin Her Adımı Şeffaf",
+    "subtitle": "Operasyon türünü seç, sana özel yol haritanı gör",
+    "ctaText": "Kendi sürecini planlamaya hazır mısın?",
+    "ctaBtn": "Ücretsiz Süreç Planla →",
+    "detail": "detay",
+    "close": "kapat",
+    "ops": {
+      "hair": "Saç Ekimi",
+      "dental": "Diş Tedavisi",
+      "aesthetic": "Estetik Cerrahi",
+      "eye": "Göz Ameliyatı",
+      "ortho": "Ortopedi"
+    }
+  },
+  "flights": {
+    "badge": "Uçuş Koordinasyonu",
+    "title": "Sağlık Yolculuğuna Uygun Uçak Biletleri",
+    "subtitle": "Operasyon tarihine göre gidiş-dönüş uçuşlarını karşılaştır, koordinatör önerilerini gör.",
+    "roundTrip": "Gidiş-Dönüş",
+    "oneWay": "Tek Yön",
+    "from": "Nereden",
+    "to": "Nereye",
+    "departure": "Gidiş Tarihi",
+    "return": "Dönüş Tarihi",
+    "passengers": "Yolcu",
+    "adult": "Yetişkin",
+    "class": "Kabin",
+    "economy": "Ekonomi",
+    "business": "Business",
+    "search": "Uçuş Ara",
+    "transfer": "1 aktarma",
+    "add": "Rotaya Ekle"
+  },
+  "auth": {
+    "register": "Üye Ol",
+    "login": "Giriş Yap",
+    "selectType": "Sana özel deneyim için kim olduğunu seç:",
+    "tourist": "Sağlık Turisti",
+    "touristDesc": "Yurt dışından tedavi için geliyorum",
+    "local": "Yerel Hasta",
+    "localDesc": "Türkiye'de yaşıyorum",
+    "companion": "Refakatçi",
+    "companionDesc": "Yakınıma eşlik ediyorum",
+    "continue": "Devam Et →",
+    "firstName": "Ad",
+    "lastName": "Soyad",
+    "email": "E-posta",
+    "phone": "Telefon",
+    "password": "Şifre",
+    "country": "Ülke",
+    "createAccount": "Hesap Oluştur",
+    "forgotPass": "Şifremi Unuttum",
+    "loginBtn": "Giriş Yap",
+    "orWith": "veya",
+    "googleLogin": "Google ile Giriş Yap",
+    "terms": "Kayıt olarak",
+    "termsLink": "Kullanım Koşulları",
+    "and": "ve",
+    "kvkkLink": "KVKK Aydınlatma Metni",
+    "termsEnd": "kabul etmiş sayılırsınız."
+  },
+  "dashboard": {
+    "welcome": "Hoş geldin 👋",
+    "operation": "Operasyon",
+    "tabs": {
+      "overview": "Genel Bakış",
+      "documents": "Belgelerim",
+      "map": "Harita",
+      "support": "Destek"
+    },
+    "overview": {
+      "processTitle": "📍 Süreç Takibi",
+      "today": "BUGÜN",
+      "remainingDays": "Kalan Gün",
+      "completed": "Tamamlanan",
+      "documents": "Belgeler",
+      "activeStep": "Aktif Adım",
+      "recentDocs": "🔒 Son Yüklenen Belgeler",
+      "coordinator": "7/24 Koordinatörün",
+      "coordinatorDesc": "sana özel atandı. Sorularını iletmek için hazır.",
+      "sendMessage": "Mesaj Gönder →"
+    },
+    "documents": {
+      "title": "🔒 Dijital Sağlık Kasası",
+      "upload": "+ Belge Yükle",
+      "encrypted": "🔐 Şifreli"
+    },
+    "map": {
+      "title": "Medikal Öncelikli Akıllı Harita",
+      "desc": "Sağlık yolculuğundaki tüm durakları haritada görüntüle. Rotadaki klinik, transfer, eczane ve restoran noktalarına tıklayarak detay al.",
+      "loading": "Harita yükleniyor…",
+      "stops": "Rota Durakları",
+      "postOpSafe": "Post-op güvenli"
+    },
+    "support": {
+      "title": "7/24 Destek Hattı",
+      "desc": "Koordinatörün her an yanında. Canlı chat yakında aktif olacak.",
+      "soon": "Yakında · Canlı Destek"
+    },
+    "home": "← Ana Sayfa"
+  }
+}

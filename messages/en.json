@@ -1,0 +1,147 @@
+{
+  "nav": {
+    "services": "Services",
+    "howItWorks": "How It Works",
+    "clinics": "Clinics",
+    "contact": "Contact",
+    "flights": "Flight Tickets",
+    "myProcess": "My Process",
+    "login": "Log In",
+    "register": "Sign Up"
+  },
+  "hero": {
+    "badge": "Turkey's First End-to-End Health Experience Platform",
+    "title1": "Your Health Journey,",
+    "title2": "Seamlessly",
+    "title3": "Transformed Into a",
+    "title4": "Life Experience",
+    "title5": "",
+    "subtitle": "From your flight to your clinic, from post-op care to your restaurant — every detail is planned in advance. Just focus on your recovery.",
+    "planBtn": "Plan My Journey →",
+    "processBtn": "Go to My Process →",
+    "howBtn": "How It Works?",
+    "stat1": "Annual Health Tourists",
+    "stat2": "End-to-End Experience",
+    "stat3": "Encrypted Document Security",
+    "stat4": "Support & Coordination"
+  },
+  "features": {
+    "badge": "360° Experience Modules",
+    "title": "Every Detail Planned in Advance",
+    "f1title": "Medical-Priority Smart Map",
+    "f1desc": "Post-op gastronomy filters, on-duty pharmacies and VIP transfer points all in one map.",
+    "f2title": "Interactive Process Timeline",
+    "f2desc": "From airport pickup to stitch removal — your entire journey on a transparent timeline.",
+    "f3title": "Digital Health Vault",
+    "f3desc": "Your medical records, test results and prescriptions secured in a GDPR-compliant encrypted vault.",
+    "f4title": "Manipulation-Proof Rating System",
+    "f4desc": "Only verified patients can leave reviews. Cryptographic hash makes fake ratings impossible.",
+    "f5title": "Post-Op Medical Care Layer",
+    "f5desc": "Certified partner salons specializing in post-transplant gentle washing and medical skin protection.",
+    "f6title": "Companion Comfort Points",
+    "f6desc": "Premium relaxation spots near clinics for companions waiting during long procedures."
+  },
+  "timeline": {
+    "badge": "Interactive Process Timeline",
+    "title": "Every Step of Your Journey, Transparent",
+    "subtitle": "Select your operation type and see your personalized roadmap",
+    "ctaText": "Ready to plan your own journey?",
+    "ctaBtn": "Plan My Journey Free →",
+    "detail": "details",
+    "close": "close",
+    "ops": {
+      "hair": "Hair Transplant",
+      "dental": "Dental Treatment",
+      "aesthetic": "Aesthetic Surgery",
+      "eye": "Eye Surgery",
+      "ortho": "Orthopedics"
+    }
+  },
+  "flights": {
+    "badge": "Flight Coordination",
+    "title": "Flights Tailored to Your Health Journey",
+    "subtitle": "Compare round-trip flights based on your operation date and see coordinator recommendations.",
+    "roundTrip": "Round Trip",
+    "oneWay": "One Way",
+    "from": "From",
+    "to": "To",
+    "departure": "Departure Date",
+    "return": "Return Date",
+    "passengers": "Passengers",
+    "adult": "Adult",
+    "class": "Cabin",
+    "economy": "Economy",
+    "business": "Business",
+    "search": "Search Flights",
+    "transfer": "1 stop",
+    "add": "Add to Route"
+  },
+  "auth": {
+    "register": "Sign Up",
+    "login": "Log In",
+    "selectType": "Select who you are for a personalized experience:",
+    "tourist": "Health Tourist",
+    "touristDesc": "I'm coming from abroad for treatment",
+    "local": "Local Patient",
+    "localDesc": "I live in Turkey",
+    "companion": "Companion",
+    "companionDesc": "I'm accompanying a loved one",
+    "continue": "Continue →",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email",
+    "phone": "Phone",
+    "password": "Password",
+    "country": "Country",
+    "createAccount": "Create Account",
+    "forgotPass": "Forgot Password",
+    "loginBtn": "Log In",
+    "orWith": "or",
+    "googleLogin": "Continue with Google",
+    "terms": "By signing up, you agree to our",
+    "termsLink": "Terms of Service",
+    "and": "and",
+    "kvkkLink": "Privacy Policy",
+    "termsEnd": "."
+  },
+  "dashboard": {
+    "welcome": "Welcome 👋",
+    "operation": "Operation",
+    "tabs": {
+      "overview": "Overview",
+      "documents": "My Documents",
+      "map": "Map",
+      "support": "Support"
+    },
+    "overview": {
+      "processTitle": "📍 Process Tracking",
+      "today": "TODAY",
+      "remainingDays": "Days Left",
+      "completed": "Completed",
+      "documents": "Documents",
+      "activeStep": "Active Step",
+      "recentDocs": "🔒 Recently Uploaded Documents",
+      "coordinator": "Your 24/7 Coordinator",
+      "coordinatorDesc": "has been assigned to you. Ready to assist at any time.",
+      "sendMessage": "Send Message →"
+    },
+    "documents": {
+      "title": "🔒 Digital Health Vault",
+      "upload": "+ Upload Document",
+      "encrypted": "🔐 Encrypted"
+    },
+    "map": {
+      "title": "Medical-Priority Smart Map",
+      "desc": "View every stop on your health journey. Tap clinics, transfers, pharmacies, and restaurants on the route for details.",
+      "loading": "Loading map…",
+      "stops": "Route Stops",
+      "postOpSafe": "Post-op safe"
+    },
+    "support": {
+      "title": "24/7 Support Line",
+      "desc": "Your coordinator is always available. Live chat coming soon.",
+      "soon": "Coming Soon · Live Support"
+    },
+    "home": "← Home"
+  }
+}

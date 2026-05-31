@@ -1,0 +1,145 @@
+{
+  "nav": {
+    "services": "Leistungen",
+    "howItWorks": "Wie es funktioniert",
+    "clinics": "Kliniken",
+    "contact": "Kontakt",
+    "flights": "Flugtickets",
+    "myProcess": "Mein Prozess",
+    "login": "Anmelden",
+    "register": "Registrieren"
+  },
+  "hero": {
+    "badge": "Türkeis erste End-to-End Gesundheitserfahrungsplattform",
+    "title1": "Deine Gesundheitsreise,",
+    "title2": "Nahtlos",
+    "title3": "in ein",
+    "title4": "Lebenserlebnis",
+    "title5": "verwandelt",
+    "subtitle": "Vom Flug bis zur Klinik, von der Nachsorge bis zum Restaurant — jedes Detail ist im Voraus geplant. Konzentriere dich einfach auf deine Erholung.",
+    "planBtn": "Meine Reise planen →",
+    "processBtn": "Zu meinem Prozess →",
+    "howBtn": "Wie funktioniert es?",
+    "stat1": "Jährliche Gesundheitstouristen",
+    "stat2": "End-to-End Erfahrung",
+    "stat3": "Verschlüsselte Dokumentensicherheit",
+    "stat4": "Support & Koordination"
+  },
+  "features": {
+    "badge": "360° Erfahrungsmodule",
+    "title": "Jedes Detail im Voraus geplant",
+    "f1title": "Medizinische Smart Map",
+    "f1desc": "Post-Op Gastronomiefilter, Apotheken und VIP-Transferpunkte auf einer Karte.",
+    "f2title": "Interaktiver Prozess-Zeitplan",
+    "f2desc": "Vom Flughafentransfer bis zur Fadenentfernung — Ihre gesamte Reise auf einer transparenten Timeline.",
+    "f3title": "Digitaler Gesundheitstresor",
+    "f3desc": "Ihre Arztberichte, Laborergebnisse und Rezepte sicher in einem DSGVO-konformen Tresor.",
+    "f4title": "Manipulationssicheres Bewertungssystem",
+    "f4desc": "Nur verifizierte Patienten können Bewertungen abgeben. Kryptografischer Hash macht Fake-Bewertungen unmöglich.",
+    "f5title": "Post-Op Pflegeschicht",
+    "f5desc": "Zertifizierte Partnersalons für schonende Nachsorge nach Haartransplantation.",
+    "f6title": "Begleitpersonen-Komfortzonen",
+    "f6desc": "Premium-Entspannungsbereiche in Klinikanähe für wartende Begleitpersonen."
+  },
+  "timeline": {
+    "badge": "Interaktiver Prozess-Zeitplan",
+    "title": "Jeder Schritt Ihrer Reise, transparent",
+    "subtitle": "Wählen Sie Ihren Operationstyp und sehen Sie Ihre personalisierte Roadmap",
+    "ctaText": "Bereit, Ihre eigene Reise zu planen?",
+    "ctaBtn": "Reise kostenlos planen →",
+    "detail": "Details",
+    "close": "Schließen",
+    "ops": {
+      "hair": "Haartransplantation",
+      "dental": "Zahnbehandlung",
+      "aesthetic": "Ästhetische Chirurgie",
+      "eye": "Augenoperation",
+      "ortho": "Orthopädie"
+    }
+  },
+  "flights": {
+    "badge": "Flugkoordination",
+    "title": "Flüge für deine Gesundheitsreise",
+    "subtitle": "Vergleiche Hin- und Rückflüge basierend auf deinem OP-Termin und sieh Koordinatoren-Empfehlungen.",
+    "roundTrip": "Hin und Zurück",
+    "oneWay": "Einfach",
+    "from": "Von",
+    "to": "Nach",
+    "departure": "Abflugdatum",
+    "return": "Rückflugdatum",
+    "passengers": "Passagiere",
+    "adult": "Erwachsener",
+    "class": "Kabine",
+    "economy": "Economy",
+    "business": "Business",
+    "search": "Flüge suchen",
+    "transfer": "1 Zwischenstopp",
+    "add": "Zur Route hinzufügen"
+  },
+  "auth": {
+    "register": "Registrieren",
+    "login": "Anmelden",
+    "selectType": "Wählen Sie Ihren Typ für ein personalisiertes Erlebnis:",
+    "tourist": "Gesundheitstourist",
+    "touristDesc": "Ich komme aus dem Ausland zur Behandlung",
+    "local": "Lokaler Patient",
+    "localDesc": "Ich lebe in der Türkei",
+    "companion": "Begleitperson",
+    "companionDesc": "Ich begleite einen Angehörigen",
+    "continue": "Weiter →",
+    "firstName": "Vorname",
+    "lastName": "Nachname",
+    "email": "E-Mail",
+    "phone": "Telefon",
+    "password": "Passwort",
+    "country": "Land",
+    "createAccount": "Konto erstellen",
+    "forgotPass": "Passwort vergessen",
+    "loginBtn": "Anmelden",
+    "orWith": "oder",
+    "googleLogin": "Mit Google fortfahren",
+    "terms": "Mit der Registrierung stimmen Sie unseren",
+    "termsLink": "Nutzungsbedingungen",
+    "and": "und",
+    "kvkkLink": "Datenschutzrichtlinien",
+    "termsEnd": "zu."
+  },
+  "dashboard": {
+    "welcome": "Willkommen 👋",
+    "operation": "Operation",
+    "tabs": {
+      "overview": "Übersicht",
+      "documents": "Meine Dokumente",
+      "map": "Karte",
+      "support": "Support"
+    },
+    "overview": {
+      "processTitle": "📍 Prozessverfolgung",
+      "today": "HEUTE",
+      "remainingDays": "Verbleibende Tage",
+      "completed": "Abgeschlossen",
+      "documents": "Dokumente",
+      "activeStep": "Aktiver Schritt",
+      "recentDocs": "🔒 Zuletzt hochgeladene Dokumente",
+      "coordinator": "Ihr 24/7-Koordinator",
+      "coordinatorDesc": "wurde Ihnen zugewiesen und steht jederzeit zur Verfügung.",
+      "sendMessage": "Nachricht senden →"
+    },
+    "documents": {
+      "title": "🔒 Digitaler Gesundheitstresor",
+      "upload": "+ Dokument hochladen",
+      "encrypted": "🔐 Verschlüsselt"
+    },
+    "map": {
+      "title": "Medizinische Smart Map",
+      "desc": "Post-Op Filter, Apotheken und VIP-Transferpunkte — demnächst verfügbar.",
+      "soon": "Demnächst · Google Maps Integration"
+    },
+    "support": {
+      "title": "24/7 Support-Hotline",
+      "desc": "Ihr Koordinator ist immer erreichbar. Live-Chat kommt bald.",
+      "soon": "Demnächst · Live-Support"
+    },
+    "home": "← Startseite"
+  }
+}
